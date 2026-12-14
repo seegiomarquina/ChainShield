@@ -1,4 +1,4 @@
-# ChainShield AI
+# ChainShield 
 ### Supply Chain Collapse Prediction & Network Resilience Intelligence
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
